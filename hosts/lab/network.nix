@@ -83,9 +83,11 @@ in {
   };
 
   networking.firewall.allowedTCPPortRanges = [
+    { from = 2000; to = 2999; }
     { from = 51000; to = 51999; }
   ];
   networking.firewall.allowedUDPPortRanges = [
+    { from = 2000; to = 2999; }
     { from = 51000; to = 51999; }
   ];
 
